@@ -1,1 +1,2 @@
 this is a bug-fixs branch in git software 
+hello i'm just checking how was your branch
